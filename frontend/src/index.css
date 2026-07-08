@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-app-bg bg-hero-grid text-white antialiased;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+.glass-card {
+  @apply rounded-2xl border border-app-border bg-app-card/90 shadow-glow backdrop-blur;
+}
+
+.interactive {
+  @apply transition duration-200 ease-out hover:-translate-y-0.5 hover:border-indigo-500/60;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 9999px;
+}
